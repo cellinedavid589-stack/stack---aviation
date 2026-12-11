@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1810" viewBox="0 0 1400 1810">
+<rect width="100%" height="100%" fill="white"/>
+<text x="700" y="39" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="39" font-weight="700" fill="#183344" text-anchor="middle" dominant-baseline="central">航空 PEMFC 研究技术路线</text>
+<rect x="45" y="85" width="1310" height="145" rx="12" fill="#F3F5F7" stroke="#AABBC8" stroke-width="2"/>
+<text x="700" y="117" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="33" font-weight="700" fill="#183344" text-anchor="middle" dominant-baseline="central">航空飞行任务与环境边界</text>
+<text x="700" y="164" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">起飞—爬升—巡航—下降等阶段 · 时变负载</text>
+<text x="700" y="206" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">常温常压  /  高温常压  /  常温低压  /  高温低压</text>
+<polyline points="700,232 700,270" fill="none" stroke="#315E83" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="700,270 706.24,257.0 693.76,257.0" fill="#315E83"/>
+<rect x="45" y="274" width="1310" height="519" rx="12" fill="#F7FAFD" stroke="#8AAAC3" stroke-width="3"/>
+<rect x="62" y="290" width="1276" height="58" rx="6" fill="#DFEAF4" stroke="#DFEAF4" stroke-width="2"/>
+<text x="700" y="319" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="35" font-weight="700" fill="#315E83" text-anchor="middle" dominant-baseline="central">01  跨尺度建模、衰退耦合与实验标定</text>
+<rect x="75" y="370" width="330" height="200" rx="12" fill="white" stroke="#9EB7CB" stroke-width="2"/>
+<rect x="510" y="370" width="410" height="200" rx="12" fill="white" stroke="#9EB7CB" stroke-width="2"/>
+<rect x="1025" y="370" width="300" height="200" rx="12" fill="white" stroke="#9EB7CB" stroke-width="2"/>
+<text x="240" y="405" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700" fill="#183344" text-anchor="middle" dominant-baseline="central">单体尺度 CFD</text>
+<text x="240" y="455" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">内部流道流动模拟</text>
+<text x="240" y="498" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">流阻与压降特性</text>
+<text x="240" y="539" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">压降关系标定</text>
+<text x="715" y="405" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700" fill="#183344" text-anchor="middle" dominant-baseline="central">电堆瞬态系统模型</text>
+<text x="715" y="455" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">流动网络 ＋ 传热</text>
+<text x="715" y="498" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">一维单片性能</text>
+<text x="715" y="539" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">逐片状态与输出响应</text>
+<text x="1175" y="405" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" fill="#183344" text-anchor="middle" dominant-baseline="central">阴极催化剂衰退</text>
+<text x="1175" y="455" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">铂氧化、溶解</text>
+<text x="1175" y="498" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">奥斯特瓦尔德熟化</text>
+<text x="1175" y="539" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">逐片 ECSA 状态</text>
+<text x="457" y="468" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#315E83" text-anchor="middle" dominant-baseline="central">流阻</text>
+<polyline points="407,497 507,497" fill="none" stroke="#315E83" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="507,497 494.0,490.76 494.0,503.24" fill="#315E83"/>
+<text x="972" y="434" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" fill="#315E83" text-anchor="middle" dominant-baseline="central">运行历程</text>
+<polyline points="922,460 1022,460" fill="none" stroke="#315E83" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="1022,460 1009.0,453.76 1009.0,466.24" fill="#315E83"/>
+<polyline points="1175,572 1175,616 815,616 815,573" fill="none" stroke="#315E83" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="815,573 808.76,586.0 821.24,586.0" fill="#315E83"/>
+<text x="1000" y="593" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="400" fill="#315E83" text-anchor="middle" dominant-baseline="central">ECSA 反馈</text>
+<rect x="75" y="665" width="1250" height="77" rx="12" fill="white" stroke="#9EB7CB" stroke-width="2"/>
+<text x="265" y="703" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="31" font-weight="700" fill="#183344" text-anchor="middle" dominant-baseline="central">航空工况单片实验</text>
+<text x="870" y="702" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">极化曲线 · 电压电流 · EIS</text>
+<polyline points="610,663 610,574" fill="none" stroke="#315E83" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="610,574 603.76,587.0 616.24,587.0" fill="#315E83"/>
+<text x="503" y="621" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="400" fill="#315E83" text-anchor="middle" dominant-baseline="central">标定与验证</text>
+<text x="700" y="768" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#315E83" text-anchor="middle" dominant-baseline="central">形成：逐片动态状态预测与衰退评价能力</text>
+<polyline points="700,796 700,832" fill="none" stroke="#347663" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="700,832 706.24,819.0 693.76,819.0" fill="#347663"/>
+<rect x="45" y="836" width="1310" height="344" rx="12" fill="#F6FAF7" stroke="#9DBBAA" stroke-width="3"/>
+<rect x="62" y="852" width="1276" height="58" rx="6" fill="#E0EEE4" stroke="#E0EEE4" stroke-width="2"/>
+<text x="700" y="881" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="35" font-weight="700" fill="#347663" text-anchor="middle" dominant-baseline="central">02  航空工况下水热输运与主控机制研究</text>
+<rect x="75" y="934" width="396" height="157" rx="12" fill="white" stroke="#A6C2B3" stroke-width="2"/>
+<rect x="502" y="934" width="396" height="157" rx="12" fill="white" stroke="#A6C2B3" stroke-width="2"/>
+<rect x="929" y="934" width="396" height="157" rx="12" fill="white" stroke="#A6C2B3" stroke-width="2"/>
+<text x="273" y="968" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#183344" text-anchor="middle" dominant-baseline="central">环境与负载影响</text>
+<text x="700" y="968" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#183344" text-anchor="middle" dominant-baseline="central">水热动态与片间差异</text>
+<text x="1127" y="968" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#183344" text-anchor="middle" dominant-baseline="central">主控因素与耐久评价</text>
+<text x="273" y="1016" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">四类温压场景对照</text>
+<text x="273" y="1058" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">典型飞行阶段分析</text>
+<text x="700" y="1016" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">供气 / 温度 / 水分状态</text>
+<text x="700" y="1058" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">输出性能与分布一致性</text>
+<text x="1127" y="1016" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">参数敏感性与过程关联</text>
+<text x="1127" y="1058" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">ECSA 损失与性能影响</text>
+<text x="700" y="1138" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" fill="#347663" text-anchor="middle" dominant-baseline="central">明确：主控参数、敏感阶段与水热调控方向</text>
+<polyline points="700,1183 700,1221" fill="none" stroke="#A76A32" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="700,1221 706.24,1208.0 693.76,1208.0" fill="#A76A32"/>
+<rect x="45" y="1225" width="1310" height="380" rx="12" fill="#FDF9F4" stroke="#D3B393" stroke-width="3"/>
+<rect x="62" y="1241" width="1276" height="58" rx="6" fill="#F6E5D3" stroke="#F6E5D3" stroke-width="2"/>
+<text x="700" y="1270" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="35" font-weight="700" fill="#A76A32" text-anchor="middle" dominant-baseline="central">03  考虑衰退的结构与运行综合优化</text>
+<rect x="75" y="1325" width="585" height="120" rx="12" fill="white" stroke="#D8BA9D" stroke-width="2"/>
+<rect x="740" y="1325" width="585" height="120" rx="12" fill="white" stroke="#D8BA9D" stroke-width="2"/>
+<text x="367" y="1360" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700" fill="#183344" text-anchor="middle" dominant-baseline="central">结构参数优化</text>
+<text x="367" y="1410" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">流道、歧管等关键参数</text>
+<text x="1032" y="1360" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700" fill="#183344" text-anchor="middle" dominant-baseline="central">运行调控优化</text>
+<text x="1032" y="1410" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">供气 · 加湿 · 冷却策略</text>
+<polyline points="367,1448 367,1471" fill="none" stroke="#A76A32" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="367,1471 372.28,1460.0 361.72,1460.0" fill="#A76A32"/>
+<polyline points="1032,1448 1032,1471" fill="none" stroke="#A76A32" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1032,1471 1037.28,1460.0 1026.72,1460.0" fill="#A76A32"/>
+<rect x="75" y="1477" width="1250" height="101" rx="7" fill="#FCF2E7" stroke="#E0C7AC" stroke-width="2"/>
+<text x="700" y="1510" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700" fill="#A76A32" text-anchor="middle" dominant-baseline="central">多目标权衡：性能 / 效率与累计衰退</text>
+<text x="700" y="1554" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">满足任务功率需求与水热运行约束</text>
+<polyline points="700,1608 700,1650" fill="none" stroke="#183344" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="700,1650 706.24,1637.0 693.76,1637.0" fill="#183344"/>
+<rect x="45" y="1654" width="1310" height="115" rx="12" fill="#EBF0F4" stroke="#7F98AA" stroke-width="3"/>
+<text x="700" y="1690" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#183344" text-anchor="middle" dominant-baseline="central">典型任务与极端工况对照验证</text>
+<text x="700" y="1737" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="31" font-weight="400" fill="#183344" text-anchor="middle" dominant-baseline="central">形成结构设计建议与考虑衰退的水热调控准则</text>
+</svg>

@@ -1,0 +1,28 @@
+工具：内置 imagegen。
+用途：空腔型与流道—肋型分配区概念解释，非论文CAD复现、非CFD计算结果。
+依据：Zhang 2025 图2、表1、图5；Wang 2023 第10页与图7(c)。
+CR图中末端连通带是为解释少量支路到多条主流道的连接而选择的一种示意，不代表所有CR结构。
+
+生成提示词：
+Use case: scientific-educational.
+Create a clear precise engineering CAD illustration in simplified Chinese on a clean white background. Landscape image, four panels in a 2 by 2 grid. This is a comparison of TWO non-dot-matrix PEM fuel cell inlet gas distributor concepts, NOT a numerical CFD result or exact reproduction of any paper.
+
+Title "除点阵外的两类分配区"
+Small subtitle "空腔型 ECDZ 与流道—肋型 CR｜入口局部概念示意"
+Column headers: left "实体板（覆盖面隐藏）", right "抽取后的流体域".
+Row 1 title "A 空腔型 ECDZ".
+Row 2 title "B 流道—肋型 CR".
+
+Shared geometry and aesthetics: near-isometric CAD view, gas enters from a short side neck at the left, passes through a broad shallow distributor extending to the right, then enters many straight parallel main channels running right. Only local entrance segment is shown. 8 to 12 main channels are enough, no numeric dimensions. Gray metallic solids on left, opaque light blue extracted gas volume on right. All cavities and extracted volumes have visible finite thickness; main-channel fluid fingers are separated, with white spaces representing ribs; there must NOT be a continuous blue base underneath the separated channel fingers.
+
+A left panel: gray open shallow empty chamber, no posts, no bumps, no internal divider ribs within the broad distribution chamber. Gray floor, perimeter and downstream parallel gray ribs delimit the flow volume. Cover hidden.
+A right: its exact conceptual gas-volume complement: short blue inlet neck connected to a broad uninterrupted thin blue slab, then directly and continuously into multiple separated slender parallel blue channel fingers. No perforations or interior slots in distributor. Add 3 smooth orange schematic arrows spreading from neck through chamber into different channel entries. Leader label "连续空腔，无内部凸台". One short label "流体域".
+
+B left panel: gray open shallow chamber with 3 long solid curved guide ribs, each spanning the shallow chamber height, that start a short distance AFTER the inlet throat and fan out across the widening distributor. They create 4 gas feed passages; their downstream tips stop BEFORE the main-channel rib entrances, leaving a clearly visible short transverse continuous transition gap that connects to 12 downstream narrow straight parallel main grooves. Ensure gas can go around the guide-rib tips through the SHORT connecting strip, and do not block any channel. Show a long-rib leader "长导流肋"; transition gap leader "连通过渡带". This is ONE plausible CR variant, not a universal topology.
+B right: ONLY the extracted BLUE fluid complementary volume: inlet neck, broad distributor containing 3 long thin curved white cut-outs EXACTLY corresponding to the removed solid guide ribs; short blue transverse connected strip after the cut-outs; 12 separate straight blue fluid fingers extending right. The white elongated cut-outs have visible blue inner sidewalls, are NOT additional fluid channels. Blue areas BETWEEN the long white cut-outs are gas feed passages. Add 4 short smooth orange arrows through BLUE feed passages, avoiding ALL white solid-rib cut-outs, then turn towards a few fine channel entrances through the connected strip. Leader to elongated cut-out: "长条空缺 = 实体肋位置". Leader to blue gap between cut-outs: "气体支路". Leader to transverse blue strip: "过渡带连通主流道".
+
+Make diagrams large, text legible, and all correspondence between left solid and right fluid physically intelligible. Light professional CAD shading; no transparent water, no CFD contour colorbar. Do NOT add dot-matrix holes or posts anywhere in these non-dot-matrix panels. No extra third type.
+Footer:
+"蓝色代表气体体积；白色扣除区对应实体肋。箭头为方向示意，非计算流线。"
+"CR 图示采用支路末端连通的一种构型；具体分组与尺寸后续设计。"
+"文献依据：Zhang 2025（空腔型）；Wang 2023（流道—肋型）。"

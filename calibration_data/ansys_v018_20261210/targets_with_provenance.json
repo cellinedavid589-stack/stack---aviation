@@ -1,0 +1,3501 @@
+{
+  "source_original": "E:\\weixinchat\\xwechat_files\\wxid_dkj0yscy2xd122_3745\\temp\\RWTemp\\2026-12\\b555e36aac03c436970368f1469768f0\\v018_极化工况汇总.xlsx",
+  "source_snapshot": "E:\\DeskTop\\主要科研\\stack - aviation\\calibration_data\\ansys_v018_20261210\\source\\v018_极化工况汇总.xlsx",
+  "sha256": "73d65b06f5efe3202c2fe605618e33759b7a25b7f5591219e2c42a00c554b9a2",
+  "sheet": "极化工况",
+  "extracted_cells": [
+    {
+      "cell": "B2",
+      "type": "s",
+      "value": "v018 单片燃料电池极化工况汇总",
+      "cached_value": "v018 单片燃料电池极化工况汇总",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "B3",
+      "type": "s",
+      "value": "极化工况",
+      "cached_value": "极化工况",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D3",
+      "type": "s",
+      "value": "活性面积 349.25 cm²",
+      "cached_value": "活性面积 349.25 cm²",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "F3",
+      "type": "s",
+      "value": "— 表示缺少该电压的保存场或续算监视值",
+      "cached_value": "— 表示缺少该电压的保存场或续算监视值",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "B5",
+      "type": "s",
+      "value": "指标",
+      "cached_value": "指标",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C5",
+      "type": "s",
+      "value": "单位",
+      "cached_value": "单位",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D5",
+      "type": "n",
+      "value": 0.685,
+      "cached_value": 0.685,
+      "number_format": "0.000 \"V\"",
+      "comment": null
+    },
+    {
+      "cell": "E5",
+      "type": "n",
+      "value": 0.7,
+      "cached_value": 0.7,
+      "number_format": "0.000 \"V\"",
+      "comment": null
+    },
+    {
+      "cell": "F5",
+      "type": "n",
+      "value": 0.75,
+      "cached_value": 0.75,
+      "number_format": "0.000 \"V\"",
+      "comment": null
+    },
+    {
+      "cell": "G5",
+      "type": "n",
+      "value": 0.8,
+      "cached_value": 0.8,
+      "number_format": "0.000 \"V\"",
+      "comment": null
+    },
+    {
+      "cell": "H5",
+      "type": "n",
+      "value": 0.85,
+      "cached_value": 0.85,
+      "number_format": "0.000 \"V\"",
+      "comment": null
+    },
+    {
+      "cell": "I5",
+      "type": "n",
+      "value": 0.9,
+      "cached_value": 0.9,
+      "number_format": "0.000 \"V\"",
+      "comment": null
+    },
+    {
+      "cell": "A6",
+      "type": "s",
+      "value": "x",
+      "cached_value": "x",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "B6",
+      "type": "s",
+      "value": "入口与出口工况",
+      "cached_value": "入口与出口工况",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "B7",
+      "type": "s",
+      "value": "阳极湿氢入口温度",
+      "cached_value": "阳极湿氢入口温度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C7",
+      "type": "s",
+      "value": "°C",
+      "cached_value": "°C",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D7",
+      "type": "n",
+      "value": 80,
+      "cached_value": 80,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "E7",
+      "type": "n",
+      "value": 80,
+      "cached_value": 80,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "F7",
+      "type": "n",
+      "value": 80,
+      "cached_value": 80,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "G7",
+      "type": "n",
+      "value": 80,
+      "cached_value": 80,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "H7",
+      "type": "n",
+      "value": 80,
+      "cached_value": 80,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "I7",
+      "type": "n",
+      "value": 80,
+      "cached_value": 80,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "B8",
+      "type": "s",
+      "value": "阴极湿空气入口温度",
+      "cached_value": "阴极湿空气入口温度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C8",
+      "type": "s",
+      "value": "°C",
+      "cached_value": "°C",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D8",
+      "type": "n",
+      "value": 80,
+      "cached_value": 80,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "E8",
+      "type": "n",
+      "value": 80,
+      "cached_value": 80,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "F8",
+      "type": "n",
+      "value": 80,
+      "cached_value": 80,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "G8",
+      "type": "n",
+      "value": 80,
+      "cached_value": 80,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "H8",
+      "type": "n",
+      "value": 80,
+      "cached_value": 80,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "I8",
+      "type": "n",
+      "value": 80,
+      "cached_value": 80,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "B9",
+      "type": "s",
+      "value": "阳极湿氢入口总质量流量",
+      "cached_value": "阳极湿氢入口总质量流量",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C9",
+      "type": "s",
+      "value": "mg/s",
+      "cached_value": "mg/s",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D9",
+      "type": "n",
+      "value": 15.784,
+      "cached_value": 15.784,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "E9",
+      "type": "n",
+      "value": 15.784,
+      "cached_value": 15.784,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "F9",
+      "type": "n",
+      "value": 15.784,
+      "cached_value": 15.784,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "G9",
+      "type": "n",
+      "value": 15.784,
+      "cached_value": 15.784,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "H9",
+      "type": "n",
+      "value": 15.784,
+      "cached_value": 15.784,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "I9",
+      "type": "n",
+      "value": 15.784,
+      "cached_value": 15.784,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "B10",
+      "type": "s",
+      "value": "阴极湿空气入口总质量流量",
+      "cached_value": "阴极湿空气入口总质量流量",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C10",
+      "type": "s",
+      "value": "mg/s",
+      "cached_value": "mg/s",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D10",
+      "type": "n",
+      "value": 397.012,
+      "cached_value": 397.012,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "E10",
+      "type": "n",
+      "value": 397.012,
+      "cached_value": 397.012,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "F10",
+      "type": "n",
+      "value": 397.012,
+      "cached_value": 397.012,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "G10",
+      "type": "n",
+      "value": 397.012,
+      "cached_value": 397.012,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "H10",
+      "type": "n",
+      "value": 397.012,
+      "cached_value": 397.012,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "I10",
+      "type": "n",
+      "value": 397.012,
+      "cached_value": 397.012,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "B11",
+      "type": "s",
+      "value": "阳极入口 H₂ 摩尔分数（湿基）",
+      "cached_value": "阳极入口 H₂ 摩尔分数（湿基）",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C11",
+      "type": "s",
+      "value": "%",
+      "cached_value": "%",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D11",
+      "type": "n",
+      "value": 0.9064,
+      "cached_value": 0.9064,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "E11",
+      "type": "n",
+      "value": 0.9064,
+      "cached_value": 0.9064,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "F11",
+      "type": "n",
+      "value": 0.9064,
+      "cached_value": 0.9064,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "G11",
+      "type": "n",
+      "value": 0.9064,
+      "cached_value": 0.9064,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "H11",
+      "type": "n",
+      "value": 0.9064,
+      "cached_value": 0.9064,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "I11",
+      "type": "n",
+      "value": 0.9064,
+      "cached_value": 0.9064,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "B12",
+      "type": "s",
+      "value": "阴极入口 O₂ 摩尔分数（湿基）",
+      "cached_value": "阴极入口 O₂ 摩尔分数（湿基）",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C12",
+      "type": "s",
+      "value": "%",
+      "cached_value": "%",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D12",
+      "type": "n",
+      "value": 0.1903,
+      "cached_value": 0.1903,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "E12",
+      "type": "n",
+      "value": 0.1903,
+      "cached_value": 0.1903,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "F12",
+      "type": "n",
+      "value": 0.1903,
+      "cached_value": 0.1903,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "G12",
+      "type": "n",
+      "value": 0.1903,
+      "cached_value": 0.1903,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "H12",
+      "type": "n",
+      "value": 0.1903,
+      "cached_value": 0.1903,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "I12",
+      "type": "n",
+      "value": 0.1903,
+      "cached_value": 0.1903,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "B13",
+      "type": "s",
+      "value": "入口 H₂ 质量流量",
+      "cached_value": "入口 H₂ 质量流量",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C13",
+      "type": "s",
+      "value": "mg/s",
+      "cached_value": "mg/s",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D13",
+      "type": "n",
+      "value": 8.209,
+      "cached_value": 8.209,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "E13",
+      "type": "n",
+      "value": 8.209,
+      "cached_value": 8.209,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "F13",
+      "type": "n",
+      "value": 8.209,
+      "cached_value": 8.209,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "G13",
+      "type": "n",
+      "value": 8.209,
+      "cached_value": 8.209,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "H13",
+      "type": "n",
+      "value": 8.209,
+      "cached_value": 8.209,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "I13",
+      "type": "n",
+      "value": 8.209,
+      "cached_value": 8.209,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "B14",
+      "type": "s",
+      "value": "入口 O₂ 质量流量",
+      "cached_value": "入口 O₂ 质量流量",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C14",
+      "type": "s",
+      "value": "mg/s",
+      "cached_value": "mg/s",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D14",
+      "type": "n",
+      "value": 86.87,
+      "cached_value": 86.87,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "E14",
+      "type": "n",
+      "value": 86.87,
+      "cached_value": 86.87,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "F14",
+      "type": "n",
+      "value": 86.87,
+      "cached_value": 86.87,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "G14",
+      "type": "n",
+      "value": 86.87,
+      "cached_value": 86.87,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "H14",
+      "type": "n",
+      "value": 86.87,
+      "cached_value": 86.87,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "I14",
+      "type": "n",
+      "value": 86.87,
+      "cached_value": 86.87,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "B15",
+      "type": "s",
+      "value": "两侧气体入口 H₂O 摩尔分数（湿基）",
+      "cached_value": "两侧气体入口 H₂O 摩尔分数（湿基）",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C15",
+      "type": "s",
+      "value": "%",
+      "cached_value": "%",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D15",
+      "type": "n",
+      "value": 0.0936,
+      "cached_value": 0.0936,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "E15",
+      "type": "n",
+      "value": 0.0936,
+      "cached_value": 0.0936,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "F15",
+      "type": "n",
+      "value": 0.0936,
+      "cached_value": 0.0936,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "G15",
+      "type": "n",
+      "value": 0.0936,
+      "cached_value": 0.0936,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "H15",
+      "type": "n",
+      "value": 0.0936,
+      "cached_value": 0.0936,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "I15",
+      "type": "n",
+      "value": 0.0936,
+      "cached_value": 0.0936,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "B16",
+      "type": "s",
+      "value": "阴极入口 N₂ 摩尔分数（湿基）",
+      "cached_value": "阴极入口 N₂ 摩尔分数（湿基）",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C16",
+      "type": "s",
+      "value": "%",
+      "cached_value": "%",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D16",
+      "type": "n",
+      "value": 0.7161,
+      "cached_value": 0.7161,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "E16",
+      "type": "n",
+      "value": 0.7161,
+      "cached_value": 0.7161,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "F16",
+      "type": "n",
+      "value": 0.7161,
+      "cached_value": 0.7161,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "G16",
+      "type": "n",
+      "value": 0.7161,
+      "cached_value": 0.7161,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "H16",
+      "type": "n",
+      "value": 0.7161,
+      "cached_value": 0.7161,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "I16",
+      "type": "n",
+      "value": 0.7161,
+      "cached_value": 0.7161,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "B17",
+      "type": "s",
+      "value": "每侧冷却水入口温度",
+      "cached_value": "每侧冷却水入口温度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C17",
+      "type": "s",
+      "value": "°C",
+      "cached_value": "°C",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D17",
+      "type": "n",
+      "value": 65,
+      "cached_value": 65,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "E17",
+      "type": "n",
+      "value": 65,
+      "cached_value": 65,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "F17",
+      "type": "n",
+      "value": 65,
+      "cached_value": 65,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "G17",
+      "type": "n",
+      "value": 65,
+      "cached_value": 65,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "H17",
+      "type": "n",
+      "value": 65,
+      "cached_value": 65,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "I17",
+      "type": "n",
+      "value": 65,
+      "cached_value": 65,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "B18",
+      "type": "s",
+      "value": "每侧冷却水入口质量流量",
+      "cached_value": "每侧冷却水入口质量流量",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C18",
+      "type": "s",
+      "value": "g/s",
+      "cached_value": "g/s",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D18",
+      "type": "n",
+      "value": 8.551,
+      "cached_value": 8.551,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "E18",
+      "type": "n",
+      "value": 8.551,
+      "cached_value": 8.551,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "F18",
+      "type": "n",
+      "value": 8.551,
+      "cached_value": 8.551,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "G18",
+      "type": "n",
+      "value": 8.551,
+      "cached_value": 8.551,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "H18",
+      "type": "n",
+      "value": 8.551,
+      "cached_value": 8.551,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "I18",
+      "type": "n",
+      "value": 8.551,
+      "cached_value": 8.551,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "B19",
+      "type": "s",
+      "value": "两侧气体出口设定绝压",
+      "cached_value": "两侧气体出口设定绝压",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C19",
+      "type": "s",
+      "value": "kPa",
+      "cached_value": "kPa",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D19",
+      "type": "n",
+      "value": 253.313,
+      "cached_value": 253.313,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "E19",
+      "type": "n",
+      "value": 253.313,
+      "cached_value": 253.313,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "F19",
+      "type": "n",
+      "value": 253.313,
+      "cached_value": 253.313,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "G19",
+      "type": "n",
+      "value": 253.313,
+      "cached_value": 253.313,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "H19",
+      "type": "n",
+      "value": 253.313,
+      "cached_value": 253.313,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "I19",
+      "type": "n",
+      "value": 253.313,
+      "cached_value": 253.313,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "B20",
+      "type": "s",
+      "value": "每侧冷却水出口设定绝压",
+      "cached_value": "每侧冷却水出口设定绝压",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C20",
+      "type": "s",
+      "value": "kPa",
+      "cached_value": "kPa",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D20",
+      "type": "n",
+      "value": 150,
+      "cached_value": 150,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "E20",
+      "type": "n",
+      "value": 150,
+      "cached_value": 150,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "F20",
+      "type": "n",
+      "value": 150,
+      "cached_value": 150,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "G20",
+      "type": "n",
+      "value": 150,
+      "cached_value": 150,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "H20",
+      "type": "n",
+      "value": 150,
+      "cached_value": 150,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "I20",
+      "type": "n",
+      "value": 150,
+      "cached_value": 150,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "A21",
+      "type": "s",
+      "value": "x",
+      "cached_value": "x",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "B21",
+      "type": "s",
+      "value": "仿真结果",
+      "cached_value": "仿真结果",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "B22",
+      "type": "s",
+      "value": "数据状态",
+      "cached_value": "数据状态",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D22",
+      "type": "s",
+      "value": "续算监视值",
+      "cached_value": "续算监视值",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "E22",
+      "type": "s",
+      "value": "已取点",
+      "cached_value": "已取点",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "F22",
+      "type": "s",
+      "value": "保存场，续算中",
+      "cached_value": "保存场，续算中",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "G22",
+      "type": "s",
+      "value": "保存场，续算中",
+      "cached_value": "保存场，续算中",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "H22",
+      "type": "s",
+      "value": "保存场，续算中",
+      "cached_value": "保存场，续算中",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "I22",
+      "type": "s",
+      "value": "保存场，续算中",
+      "cached_value": "保存场，续算中",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "B23",
+      "type": "s",
+      "value": "对应目标电压迭代步",
+      "cached_value": "对应目标电压迭代步",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C23",
+      "type": "s",
+      "value": "步",
+      "cached_value": "步",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D23",
+      "type": "n",
+      "value": 240,
+      "cached_value": 240,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "E23",
+      "type": "n",
+      "value": 500,
+      "cached_value": 500,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "F23",
+      "type": "n",
+      "value": 2100,
+      "cached_value": 2100,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "G23",
+      "type": "n",
+      "value": 2100,
+      "cached_value": 2100,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "H23",
+      "type": "n",
+      "value": 1700,
+      "cached_value": 1700,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "I23",
+      "type": "n",
+      "value": 2100,
+      "cached_value": 2100,
+      "number_format": "0",
+      "comment": null
+    },
+    {
+      "cell": "B24",
+      "type": "s",
+      "value": "阴极端电流",
+      "cached_value": "阴极端电流",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C24",
+      "type": "s",
+      "value": "A",
+      "cached_value": "A",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D24",
+      "type": "n",
+      "value": 548.37,
+      "cached_value": 548.37,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "E24",
+      "type": "n",
+      "value": 503.44,
+      "cached_value": 503.44,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "F24",
+      "type": "n",
+      "value": 294.02,
+      "cached_value": 294.02,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "G24",
+      "type": "n",
+      "value": 174.49,
+      "cached_value": 174.49,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "H24",
+      "type": "n",
+      "value": 70.37,
+      "cached_value": 70.37,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "I24",
+      "type": "n",
+      "value": 18.44,
+      "cached_value": 18.44,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "B25",
+      "type": "s",
+      "value": "电流密度",
+      "cached_value": "电流密度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C25",
+      "type": "s",
+      "value": "A/cm²",
+      "cached_value": "A/cm²",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D25",
+      "type": "n",
+      "value": 1.5701284,
+      "cached_value": 1.5701284,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "E25",
+      "type": "n",
+      "value": 1.4414817523264136,
+      "cached_value": 1.4414817523264136,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "F25",
+      "type": "n",
+      "value": 0.8418553958482462,
+      "cached_value": 0.8418553958482462,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "G25",
+      "type": "n",
+      "value": 0.4996276506800286,
+      "cached_value": 0.4996276506800286,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "H25",
+      "type": "n",
+      "value": 0.20150058668575518,
+      "cached_value": 0.20150058668575518,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "I25",
+      "type": "n",
+      "value": 0.05279729620615605,
+      "cached_value": 0.05279729620615605,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "B26",
+      "type": "s",
+      "value": "功率密度",
+      "cached_value": "功率密度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C26",
+      "type": "s",
+      "value": "W/cm²",
+      "cached_value": "W/cm²",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D26",
+      "type": "f",
+      "value": "=D$5*D25",
+      "cached_value": 1.075537954,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "E26",
+      "type": "f",
+      "value": "=E$5*E25",
+      "cached_value": 1.0090372266284895,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "F26",
+      "type": "f",
+      "value": "=F$5*F25",
+      "cached_value": 0.6313915468861846,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "G26",
+      "type": "f",
+      "value": "=G$5*G25",
+      "cached_value": 0.39970212054402293,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "H26",
+      "type": "f",
+      "value": "=H$5*H25",
+      "cached_value": 0.1712754986828919,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "I26",
+      "type": "f",
+      "value": "=I$5*I25",
+      "cached_value": 0.04751756658554045,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "B27",
+      "type": "s",
+      "value": "阳极气体入口绝压",
+      "cached_value": "阳极气体入口绝压",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C27",
+      "type": "s",
+      "value": "kPa",
+      "cached_value": "kPa",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D27",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "E27",
+      "type": "n",
+      "value": 254.457,
+      "cached_value": 254.457,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "F27",
+      "type": "n",
+      "value": 254.597,
+      "cached_value": 254.597,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "G27",
+      "type": "n",
+      "value": 254.706,
+      "cached_value": 254.706,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "H27",
+      "type": "n",
+      "value": 254.818,
+      "cached_value": 254.818,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "I27",
+      "type": "n",
+      "value": 254.886,
+      "cached_value": 254.886,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "B28",
+      "type": "s",
+      "value": "阴极气体入口绝压",
+      "cached_value": "阴极气体入口绝压",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C28",
+      "type": "s",
+      "value": "kPa",
+      "cached_value": "kPa",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D28",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "E28",
+      "type": "n",
+      "value": 261.862,
+      "cached_value": 261.862,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "F28",
+      "type": "n",
+      "value": 262.096,
+      "cached_value": 262.096,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "G28",
+      "type": "n",
+      "value": 262.172,
+      "cached_value": 262.172,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "H28",
+      "type": "n",
+      "value": 262.283,
+      "cached_value": 262.283,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "I28",
+      "type": "n",
+      "value": 262.302,
+      "cached_value": 262.302,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "B29",
+      "type": "s",
+      "value": "阳极气路压降",
+      "cached_value": "阳极气路压降",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C29",
+      "type": "s",
+      "value": "kPa",
+      "cached_value": "kPa",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D29",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "E29",
+      "type": "n",
+      "value": 1.145,
+      "cached_value": 1.145,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "F29",
+      "type": "n",
+      "value": 1.285,
+      "cached_value": 1.285,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "G29",
+      "type": "n",
+      "value": 1.394,
+      "cached_value": 1.394,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "H29",
+      "type": "n",
+      "value": 1.506,
+      "cached_value": 1.506,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "I29",
+      "type": "n",
+      "value": 1.574,
+      "cached_value": 1.574,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "B30",
+      "type": "s",
+      "value": "阴极气路压降",
+      "cached_value": "阴极气路压降",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C30",
+      "type": "s",
+      "value": "kPa",
+      "cached_value": "kPa",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D30",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "E30",
+      "type": "n",
+      "value": 8.55,
+      "cached_value": 8.55,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "F30",
+      "type": "n",
+      "value": 8.784,
+      "cached_value": 8.784,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "G30",
+      "type": "n",
+      "value": 8.859,
+      "cached_value": 8.859,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "H30",
+      "type": "n",
+      "value": 8.97,
+      "cached_value": 8.97,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "I30",
+      "type": "n",
+      "value": 8.989,
+      "cached_value": 8.989,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "B31",
+      "type": "s",
+      "value": "每侧冷却水入口绝压",
+      "cached_value": "每侧冷却水入口绝压",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C31",
+      "type": "s",
+      "value": "kPa",
+      "cached_value": "kPa",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D31",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "E31",
+      "type": "n",
+      "value": 156.806,
+      "cached_value": 156.806,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "F31",
+      "type": "n",
+      "value": 156.806,
+      "cached_value": 156.806,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "G31",
+      "type": "n",
+      "value": 156.806,
+      "cached_value": 156.806,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "H31",
+      "type": "n",
+      "value": 156.806,
+      "cached_value": 156.806,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "I31",
+      "type": "n",
+      "value": 156.806,
+      "cached_value": 156.806,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "B32",
+      "type": "s",
+      "value": "每侧冷却水压降",
+      "cached_value": "每侧冷却水压降",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C32",
+      "type": "s",
+      "value": "kPa",
+      "cached_value": "kPa",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D32",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "E32",
+      "type": "n",
+      "value": 6.806,
+      "cached_value": 6.806,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "F32",
+      "type": "n",
+      "value": 6.806,
+      "cached_value": 6.806,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "G32",
+      "type": "n",
+      "value": 6.806,
+      "cached_value": 6.806,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "H32",
+      "type": "n",
+      "value": 6.806,
+      "cached_value": 6.806,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "I32",
+      "type": "n",
+      "value": 6.806,
+      "cached_value": 6.806,
+      "number_format": "0.000",
+      "comment": null
+    },
+    {
+      "cell": "B33",
+      "type": "s",
+      "value": "阳极气体出口温度",
+      "cached_value": "阳极气体出口温度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C33",
+      "type": "s",
+      "value": "°C",
+      "cached_value": "°C",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D33",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "E33",
+      "type": "n",
+      "value": 65.04,
+      "cached_value": 65.04,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "F33",
+      "type": "n",
+      "value": 65.03,
+      "cached_value": 65.03,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "G33",
+      "type": "n",
+      "value": 65.07,
+      "cached_value": 65.07,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "H33",
+      "type": "n",
+      "value": 65.07,
+      "cached_value": 65.07,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "I33",
+      "type": "n",
+      "value": 65.01,
+      "cached_value": 65.01,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "B34",
+      "type": "s",
+      "value": "阴极气体出口温度",
+      "cached_value": "阴极气体出口温度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C34",
+      "type": "s",
+      "value": "°C",
+      "cached_value": "°C",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D34",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "E34",
+      "type": "n",
+      "value": 70.03,
+      "cached_value": 70.03,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "F34",
+      "type": "n",
+      "value": 69.42,
+      "cached_value": 69.42,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "G34",
+      "type": "n",
+      "value": 67.08,
+      "cached_value": 67.08,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "H34",
+      "type": "n",
+      "value": 66.54,
+      "cached_value": 66.54,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "I34",
+      "type": "n",
+      "value": 65.39,
+      "cached_value": 65.39,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "B35",
+      "type": "s",
+      "value": "阳极侧冷却水出口温度",
+      "cached_value": "阳极侧冷却水出口温度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C35",
+      "type": "s",
+      "value": "°C",
+      "cached_value": "°C",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D35",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "E35",
+      "type": "n",
+      "value": 69.84,
+      "cached_value": 69.84,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "F35",
+      "type": "n",
+      "value": 69.34,
+      "cached_value": 69.34,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "G35",
+      "type": "n",
+      "value": 67.74,
+      "cached_value": 67.74,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "H35",
+      "type": "n",
+      "value": 67.65,
+      "cached_value": 67.65,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "I35",
+      "type": "n",
+      "value": 65.22,
+      "cached_value": 65.22,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "B36",
+      "type": "s",
+      "value": "阴极侧冷却水出口温度",
+      "cached_value": "阴极侧冷却水出口温度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C36",
+      "type": "s",
+      "value": "°C",
+      "cached_value": "°C",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D36",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "E36",
+      "type": "n",
+      "value": 69.93,
+      "cached_value": 69.93,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "F36",
+      "type": "n",
+      "value": 69.32,
+      "cached_value": 69.32,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "G36",
+      "type": "n",
+      "value": 67.76,
+      "cached_value": 67.76,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "H36",
+      "type": "n",
+      "value": 67.61,
+      "cached_value": 67.61,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "I36",
+      "type": "n",
+      "value": 65.2,
+      "cached_value": 65.2,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "B37",
+      "type": "s",
+      "value": "膜平均温度",
+      "cached_value": "膜平均温度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C37",
+      "type": "s",
+      "value": "°C",
+      "cached_value": "°C",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D37",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "E37",
+      "type": "n",
+      "value": 69.7,
+      "cached_value": 69.7,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "F37",
+      "type": "n",
+      "value": 68.51,
+      "cached_value": 68.51,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "G37",
+      "type": "n",
+      "value": 67.05,
+      "cached_value": 67.05,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "H37",
+      "type": "n",
+      "value": 66.61,
+      "cached_value": 66.61,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "I37",
+      "type": "n",
+      "value": 65.19,
+      "cached_value": 65.19,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "B38",
+      "type": "s",
+      "value": "膜最低温度",
+      "cached_value": "膜最低温度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C38",
+      "type": "s",
+      "value": "°C",
+      "cached_value": "°C",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D38",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "E38",
+      "type": "n",
+      "value": 66.16,
+      "cached_value": 66.16,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "F38",
+      "type": "n",
+      "value": 65.56,
+      "cached_value": 65.56,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "G38",
+      "type": "n",
+      "value": 65.26,
+      "cached_value": 65.26,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "H38",
+      "type": "n",
+      "value": 65.09,
+      "cached_value": 65.09,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "I38",
+      "type": "n",
+      "value": 65.02,
+      "cached_value": 65.02,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "B39",
+      "type": "s",
+      "value": "膜最高温度",
+      "cached_value": "膜最高温度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C39",
+      "type": "s",
+      "value": "°C",
+      "cached_value": "°C",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D39",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "E39",
+      "type": "n",
+      "value": 74.81,
+      "cached_value": 74.81,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "F39",
+      "type": "n",
+      "value": 73.51,
+      "cached_value": 73.51,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "G39",
+      "type": "n",
+      "value": 69.85,
+      "cached_value": 69.85,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "H39",
+      "type": "n",
+      "value": 69.42,
+      "cached_value": 69.42,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "I39",
+      "type": "n",
+      "value": 66.22,
+      "cached_value": 66.22,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "B40",
+      "type": "s",
+      "value": "膜平均水含量 λ",
+      "cached_value": "膜平均水含量 λ",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C40",
+      "type": "s",
+      "value": "mol/mol",
+      "cached_value": "mol/mol",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D40",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "E40",
+      "type": "n",
+      "value": 14.68,
+      "cached_value": 14.68,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "F40",
+      "type": "n",
+      "value": 13.13,
+      "cached_value": 13.13,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "G40",
+      "type": "n",
+      "value": 11.15,
+      "cached_value": 11.15,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "H40",
+      "type": "n",
+      "value": 9.6,
+      "cached_value": 9.6,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "I40",
+      "type": "n",
+      "value": 8.89,
+      "cached_value": 8.89,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "B41",
+      "type": "s",
+      "value": "膜最低水含量 λ",
+      "cached_value": "膜最低水含量 λ",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C41",
+      "type": "s",
+      "value": "mol/mol",
+      "cached_value": "mol/mol",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D41",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "E41",
+      "type": "n",
+      "value": 12,
+      "cached_value": 12,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "F41",
+      "type": "n",
+      "value": 10.14,
+      "cached_value": 10.14,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "G41",
+      "type": "n",
+      "value": 9.21,
+      "cached_value": 9.21,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "H41",
+      "type": "n",
+      "value": 7.23,
+      "cached_value": 7.23,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "I41",
+      "type": "n",
+      "value": 8.32,
+      "cached_value": 8.32,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "B42",
+      "type": "s",
+      "value": "膜最高水含量 λ",
+      "cached_value": "膜最高水含量 λ",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C42",
+      "type": "s",
+      "value": "mol/mol",
+      "cached_value": "mol/mol",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D42",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "E42",
+      "type": "n",
+      "value": 21.21,
+      "cached_value": 21.21,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "F42",
+      "type": "n",
+      "value": 15.58,
+      "cached_value": 15.58,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "G42",
+      "type": "n",
+      "value": 12.24,
+      "cached_value": 12.24,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "H42",
+      "type": "n",
+      "value": 10.33,
+      "cached_value": 10.33,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "I42",
+      "type": "n",
+      "value": 9.1,
+      "cached_value": 9.1,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "B43",
+      "type": "s",
+      "value": "阳极入口相对湿度",
+      "cached_value": "阳极入口相对湿度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C43",
+      "type": "s",
+      "value": "%",
+      "cached_value": "%",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D43",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "E43",
+      "type": "n",
+      "value": 0.5023,
+      "cached_value": 0.5023,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "F43",
+      "type": "n",
+      "value": 0.5025,
+      "cached_value": 0.5025,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "G43",
+      "type": "n",
+      "value": 0.5027,
+      "cached_value": 0.5027,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "H43",
+      "type": "n",
+      "value": 0.503,
+      "cached_value": 0.503,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "I43",
+      "type": "n",
+      "value": 0.5031,
+      "cached_value": 0.5031,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "B44",
+      "type": "s",
+      "value": "阳极出口相对湿度",
+      "cached_value": "阳极出口相对湿度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C44",
+      "type": "s",
+      "value": "%",
+      "cached_value": "%",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D44",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "E44",
+      "type": "n",
+      "value": 0.9959,
+      "cached_value": 0.9959,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "F44",
+      "type": "n",
+      "value": 0.9956999999999999,
+      "cached_value": 0.9956999999999999,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "G44",
+      "type": "n",
+      "value": 0.9937,
+      "cached_value": 0.9937,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "H44",
+      "type": "n",
+      "value": 0.9922,
+      "cached_value": 0.9922,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "I44",
+      "type": "n",
+      "value": 0.9691,
+      "cached_value": 0.9691,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "B45",
+      "type": "s",
+      "value": "阴极入口相对湿度",
+      "cached_value": "阴极入口相对湿度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C45",
+      "type": "s",
+      "value": "%",
+      "cached_value": "%",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D45",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "E45",
+      "type": "n",
+      "value": 0.5169,
+      "cached_value": 0.5169,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "F45",
+      "type": "n",
+      "value": 0.5173,
+      "cached_value": 0.5173,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "G45",
+      "type": "n",
+      "value": 0.5175,
+      "cached_value": 0.5175,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "H45",
+      "type": "n",
+      "value": 0.5177,
+      "cached_value": 0.5177,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "I45",
+      "type": "n",
+      "value": 0.5177,
+      "cached_value": 0.5177,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "B46",
+      "type": "s",
+      "value": "阴极出口相对湿度",
+      "cached_value": "阴极出口相对湿度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C46",
+      "type": "s",
+      "value": "%",
+      "cached_value": "%",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D46",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "E46",
+      "type": "n",
+      "value": 0.9948999999999999,
+      "cached_value": 0.9948999999999999,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "F46",
+      "type": "n",
+      "value": 0.9804,
+      "cached_value": 0.9804,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "G46",
+      "type": "n",
+      "value": 0.995,
+      "cached_value": 0.995,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "H46",
+      "type": "n",
+      "value": 0.9767,
+      "cached_value": 0.9767,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "I46",
+      "type": "n",
+      "value": 0.9465,
+      "cached_value": 0.9465,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "B47",
+      "type": "s",
+      "value": "阳极出口 H₂ 摩尔分数（湿基）",
+      "cached_value": "阳极出口 H₂ 摩尔分数（湿基）",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C47",
+      "type": "s",
+      "value": "%",
+      "cached_value": "%",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D47",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "E47",
+      "type": "n",
+      "value": 0.9001,
+      "cached_value": 0.9001,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "F47",
+      "type": "n",
+      "value": 0.9014,
+      "cached_value": 0.9014,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "G47",
+      "type": "n",
+      "value": 0.8986,
+      "cached_value": 0.8986,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "H47",
+      "type": "n",
+      "value": 0.8989,
+      "cached_value": 0.8989,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "I47",
+      "type": "n",
+      "value": 0.9017000000000001,
+      "cached_value": 0.9017000000000001,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "B48",
+      "type": "s",
+      "value": "阴极出口 O₂ 摩尔分数（湿基）",
+      "cached_value": "阴极出口 O₂ 摩尔分数（湿基）",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C48",
+      "type": "s",
+      "value": "%",
+      "cached_value": "%",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D48",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "E48",
+      "type": "n",
+      "value": 0.10640000000000001,
+      "cached_value": 0.10640000000000001,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "F48",
+      "type": "n",
+      "value": 0.1417,
+      "cached_value": 0.1417,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "G48",
+      "type": "n",
+      "value": 0.1618,
+      "cached_value": 0.1618,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "H48",
+      "type": "n",
+      "value": 0.17809999999999998,
+      "cached_value": 0.17809999999999998,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "I48",
+      "type": "n",
+      "value": 0.1873,
+      "cached_value": 0.1873,
+      "number_format": "0.00%",
+      "comment": null
+    },
+    {
+      "cell": "B49",
+      "type": "s",
+      "value": "出口 H₂ 质量流量",
+      "cached_value": "出口 H₂ 质量流量",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C49",
+      "type": "s",
+      "value": "mg/s",
+      "cached_value": "mg/s",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D49",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "E49",
+      "type": "n",
+      "value": 3.05,
+      "cached_value": 3.05,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "F49",
+      "type": "n",
+      "value": 4.97,
+      "cached_value": 4.97,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "G49",
+      "type": "n",
+      "value": 6.23,
+      "cached_value": 6.23,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "H49",
+      "type": "n",
+      "value": 7.39,
+      "cached_value": 7.39,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "I49",
+      "type": "n",
+      "value": 8.17,
+      "cached_value": 8.17,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "B50",
+      "type": "s",
+      "value": "出口 O₂ 质量流量",
+      "cached_value": "出口 O₂ 质量流量",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C50",
+      "type": "s",
+      "value": "mg/s",
+      "cached_value": "mg/s",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D50",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "E50",
+      "type": "n",
+      "value": 45.15,
+      "cached_value": 45.15,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "F50",
+      "type": "n",
+      "value": 62.5,
+      "cached_value": 62.5,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "G50",
+      "type": "n",
+      "value": 72.42,
+      "cached_value": 72.42,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "H50",
+      "type": "n",
+      "value": 81.04,
+      "cached_value": 81.04,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "I50",
+      "type": "n",
+      "value": 85.36,
+      "cached_value": 85.36,
+      "number_format": "0.00",
+      "comment": null
+    },
+    {
+      "cell": "B51",
+      "type": "s",
+      "value": "本轮续算监视电流密度",
+      "cached_value": "本轮续算监视电流密度",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "C51",
+      "type": "s",
+      "value": "A/cm²",
+      "cached_value": "A/cm²",
+      "number_format": "General",
+      "comment": null
+    },
+    {
+      "cell": "D51",
+      "type": "n",
+      "value": 1.57013,
+      "cached_value": 1.57013,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "E51",
+      "type": "s",
+      "value": "—",
+      "cached_value": "—",
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "F51",
+      "type": "n",
+      "value": 0.8404,
+      "cached_value": 0.8404,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "G51",
+      "type": "n",
+      "value": 0.49686,
+      "cached_value": 0.49686,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "H51",
+      "type": "n",
+      "value": 0.20016,
+      "cached_value": 0.20016,
+      "number_format": "0.00000",
+      "comment": null
+    },
+    {
+      "cell": "I51",
+      "type": "n",
+      "value": 0.0527,
+      "cached_value": 0.0527,
+      "number_format": "0.00000",
+      "comment": null
+    }
+  ],
+  "field_mapping": {
+    "voltage_V": {
+      "row": 5,
+      "scale": 1,
+      "offset": 0
+    },
+    "T_in_a_K": {
+      "row": 7,
+      "scale": 1,
+      "offset": 273.15
+    },
+    "T_in_c_K": {
+      "row": 8,
+      "scale": 1,
+      "offset": 273.15
+    },
+    "m_in_a_kg_s": {
+      "row": 9,
+      "scale": 1e-06,
+      "offset": 0
+    },
+    "m_in_c_kg_s": {
+      "row": 10,
+      "scale": 1e-06,
+      "offset": 0
+    },
+    "y_H2_in": {
+      "row": 11,
+      "scale": 1,
+      "offset": 0
+    },
+    "y_O2_in": {
+      "row": 12,
+      "scale": 1,
+      "offset": 0
+    },
+    "m_H2_in_kg_s": {
+      "row": 13,
+      "scale": 1e-06,
+      "offset": 0
+    },
+    "m_O2_in_kg_s": {
+      "row": 14,
+      "scale": 1e-06,
+      "offset": 0
+    },
+    "y_water_in": {
+      "row": 15,
+      "scale": 1,
+      "offset": 0
+    },
+    "y_N2_in": {
+      "row": 16,
+      "scale": 1,
+      "offset": 0
+    },
+    "T_cool_in_K": {
+      "row": 17,
+      "scale": 1,
+      "offset": 273.15
+    },
+    "m_cool_per_side_kg_s": {
+      "row": 18,
+      "scale": 0.001,
+      "offset": 0
+    },
+    "P_gas_out_abs_Pa": {
+      "row": 19,
+      "scale": 1000,
+      "offset": 0
+    },
+    "P_cool_out_abs_Pa": {
+      "row": 20,
+      "scale": 1000,
+      "offset": 0
+    },
+    "iterations_at_voltage": {
+      "row": 23,
+      "scale": 1,
+      "offset": 0
+    },
+    "current_A": {
+      "row": 24,
+      "scale": 1,
+      "offset": 0
+    },
+    "j_saved_A_m2": {
+      "row": 25,
+      "scale": 10000.0,
+      "offset": 0
+    },
+    "power_density_W_m2": {
+      "row": 26,
+      "scale": 10000.0,
+      "offset": 0
+    },
+    "P_in_a_abs_Pa": {
+      "row": 27,
+      "scale": 1000,
+      "offset": 0
+    },
+    "P_in_c_abs_Pa": {
+      "row": 28,
+      "scale": 1000,
+      "offset": 0
+    },
+    "dp_a_Pa": {
+      "row": 29,
+      "scale": 1000,
+      "offset": 0
+    },
+    "dp_c_Pa": {
+      "row": 30,
+      "scale": 1000,
+      "offset": 0
+    },
+    "P_cool_in_abs_Pa": {
+      "row": 31,
+      "scale": 1000,
+      "offset": 0
+    },
+    "dp_cool_per_side_Pa": {
+      "row": 32,
+      "scale": 1000,
+      "offset": 0
+    },
+    "T_out_a_K": {
+      "row": 33,
+      "scale": 1,
+      "offset": 273.15
+    },
+    "T_out_c_K": {
+      "row": 34,
+      "scale": 1,
+      "offset": 273.15
+    },
+    "T_cool_out_a_K": {
+      "row": 35,
+      "scale": 1,
+      "offset": 273.15
+    },
+    "T_cool_out_c_K": {
+      "row": 36,
+      "scale": 1,
+      "offset": 273.15
+    },
+    "T_mem_mean_K": {
+      "row": 37,
+      "scale": 1,
+      "offset": 273.15
+    },
+    "T_mem_min_K": {
+      "row": 38,
+      "scale": 1,
+      "offset": 273.15
+    },
+    "T_mem_max_K": {
+      "row": 39,
+      "scale": 1,
+      "offset": 273.15
+    },
+    "lambda_mem_mean": {
+      "row": 40,
+      "scale": 1,
+      "offset": 0
+    },
+    "lambda_mem_min": {
+      "row": 41,
+      "scale": 1,
+      "offset": 0
+    },
+    "lambda_mem_max": {
+      "row": 42,
+      "scale": 1,
+      "offset": 0
+    },
+    "RH_in_a": {
+      "row": 43,
+      "scale": 1,
+      "offset": 0
+    },
+    "RH_out_a": {
+      "row": 44,
+      "scale": 1,
+      "offset": 0
+    },
+    "RH_in_c": {
+      "row": 45,
+      "scale": 1,
+      "offset": 0
+    },
+    "RH_out_c": {
+      "row": 46,
+      "scale": 1,
+      "offset": 0
+    },
+    "y_H2_out": {
+      "row": 47,
+      "scale": 1,
+      "offset": 0
+    },
+    "y_O2_out": {
+      "row": 48,
+      "scale": 1,
+      "offset": 0
+    },
+    "m_H2_out_kg_s": {
+      "row": 49,
+      "scale": 1e-06,
+      "offset": 0
+    },
+    "m_O2_out_kg_s": {
+      "row": 50,
+      "scale": 1e-06,
+      "offset": 0
+    },
+    "j_continuation_A_m2": {
+      "row": 51,
+      "scale": 10000.0,
+      "offset": 0
+    }
+  },
+  "area_source": "D3",
+  "status_source": "D22:I22",
+  "diagnostics_constants": {
+    "F_C_mol": 96485.33212,
+    "M_H2_kg_mol": 0.002016,
+    "M_O2_kg_mol": 0.032,
+    "M_H2_project_kg_mol": 0.002
+  },
+  "qualification": "CFD numerical calibration targets, not independent experimental validation. No convergence certification inferred from iteration counts.",
+  "cases": [
+    {
+      "source_column": "D",
+      "source_status": "续算监视值",
+      "area_m2": 0.034925000000000005,
+      "voltage_V": 0.685,
+      "T_in_a_K": 353.15,
+      "T_in_c_K": 353.15,
+      "m_in_a_kg_s": 1.5784e-05,
+      "m_in_c_kg_s": 0.00039701199999999997,
+      "y_H2_in": 0.9064,
+      "y_O2_in": 0.1903,
+      "m_H2_in_kg_s": 8.208999999999999e-06,
+      "m_O2_in_kg_s": 8.687e-05,
+      "y_water_in": 0.0936,
+      "y_N2_in": 0.7161,
+      "T_cool_in_K": 338.15,
+      "m_cool_per_side_kg_s": 0.008551,
+      "P_gas_out_abs_Pa": 253313.0,
+      "P_cool_out_abs_Pa": 150000.0,
+      "iterations_at_voltage": 240.0,
+      "current_A": 548.37,
+      "j_saved_A_m2": 15701.284,
+      "power_density_W_m2": 10755.37954,
+      "P_in_a_abs_Pa": null,
+      "P_in_c_abs_Pa": null,
+      "dp_a_Pa": null,
+      "dp_c_Pa": null,
+      "P_cool_in_abs_Pa": null,
+      "dp_cool_per_side_Pa": null,
+      "T_out_a_K": null,
+      "T_out_c_K": null,
+      "T_cool_out_a_K": null,
+      "T_cool_out_c_K": null,
+      "T_mem_mean_K": null,
+      "T_mem_min_K": null,
+      "T_mem_max_K": null,
+      "lambda_mem_mean": null,
+      "lambda_mem_min": null,
+      "lambda_mem_max": null,
+      "RH_in_a": null,
+      "RH_out_a": null,
+      "RH_in_c": null,
+      "RH_out_c": null,
+      "y_H2_out": null,
+      "y_O2_out": null,
+      "m_H2_out_kg_s": null,
+      "m_O2_out_kg_s": null,
+      "j_continuation_A_m2": 15701.300000000001,
+      "review_role": "provisional",
+      "j_from_current_A_m2": 15701.360057265567,
+      "stoich_a_M2p016": 1.4329047821904946,
+      "stoich_a_project_M2": 1.4443680204480185,
+      "stoich_c_M32": 1.9105897480862377
+    },
+    {
+      "source_column": "E",
+      "source_status": "已取点",
+      "area_m2": 0.034925000000000005,
+      "voltage_V": 0.7,
+      "T_in_a_K": 353.15,
+      "T_in_c_K": 353.15,
+      "m_in_a_kg_s": 1.5784e-05,
+      "m_in_c_kg_s": 0.00039701199999999997,
+      "y_H2_in": 0.9064,
+      "y_O2_in": 0.1903,
+      "m_H2_in_kg_s": 8.208999999999999e-06,
+      "m_O2_in_kg_s": 8.687e-05,
+      "y_water_in": 0.0936,
+      "y_N2_in": 0.7161,
+      "T_cool_in_K": 338.15,
+      "m_cool_per_side_kg_s": 0.008551,
+      "P_gas_out_abs_Pa": 253313.0,
+      "P_cool_out_abs_Pa": 150000.0,
+      "iterations_at_voltage": 500.0,
+      "current_A": 503.44,
+      "j_saved_A_m2": 14414.817523264137,
+      "power_density_W_m2": 10090.372266284894,
+      "P_in_a_abs_Pa": 254457.0,
+      "P_in_c_abs_Pa": 261862.00000000003,
+      "dp_a_Pa": 1145.0,
+      "dp_c_Pa": 8550.0,
+      "P_cool_in_abs_Pa": 156806.0,
+      "dp_cool_per_side_Pa": 6806.0,
+      "T_out_a_K": 338.19,
+      "T_out_c_K": 343.17999999999995,
+      "T_cool_out_a_K": 342.99,
+      "T_cool_out_c_K": 343.08,
+      "T_mem_mean_K": 342.84999999999997,
+      "T_mem_min_K": 339.30999999999995,
+      "T_mem_max_K": 347.96,
+      "lambda_mem_mean": 14.68,
+      "lambda_mem_min": 12.0,
+      "lambda_mem_max": 21.21,
+      "RH_in_a": 0.5023,
+      "RH_out_a": 0.9959,
+      "RH_in_c": 0.5169,
+      "RH_out_c": 0.9948999999999999,
+      "y_H2_out": 0.9001,
+      "y_O2_out": 0.10640000000000001,
+      "m_H2_out_kg_s": 3.0499999999999996e-06,
+      "m_O2_out_kg_s": 4.515e-05,
+      "j_continuation_A_m2": null,
+      "review_role": "anchor_candidate",
+      "j_from_current_A_m2": 14414.889047959912,
+      "stoich_a_M2p016": 1.560785784621408,
+      "stoich_a_project_M2": 1.5732720708983792,
+      "stoich_c_M32": 2.081102217062709
+    },
+    {
+      "source_column": "F",
+      "source_status": "保存场，续算中",
+      "area_m2": 0.034925000000000005,
+      "voltage_V": 0.75,
+      "T_in_a_K": 353.15,
+      "T_in_c_K": 353.15,
+      "m_in_a_kg_s": 1.5784e-05,
+      "m_in_c_kg_s": 0.00039701199999999997,
+      "y_H2_in": 0.9064,
+      "y_O2_in": 0.1903,
+      "m_H2_in_kg_s": 8.208999999999999e-06,
+      "m_O2_in_kg_s": 8.687e-05,
+      "y_water_in": 0.0936,
+      "y_N2_in": 0.7161,
+      "T_cool_in_K": 338.15,
+      "m_cool_per_side_kg_s": 0.008551,
+      "P_gas_out_abs_Pa": 253313.0,
+      "P_cool_out_abs_Pa": 150000.0,
+      "iterations_at_voltage": 2100.0,
+      "current_A": 294.02,
+      "j_saved_A_m2": 8418.553958482462,
+      "power_density_W_m2": 6313.9154688618455,
+      "P_in_a_abs_Pa": 254597.0,
+      "P_in_c_abs_Pa": 262096.0,
+      "dp_a_Pa": 1285.0,
+      "dp_c_Pa": 8784.0,
+      "P_cool_in_abs_Pa": 156806.0,
+      "dp_cool_per_side_Pa": 6806.0,
+      "T_out_a_K": 338.17999999999995,
+      "T_out_c_K": 342.57,
+      "T_cool_out_a_K": 342.49,
+      "T_cool_out_c_K": 342.46999999999997,
+      "T_mem_mean_K": 341.65999999999997,
+      "T_mem_min_K": 338.71,
+      "T_mem_max_K": 346.65999999999997,
+      "lambda_mem_mean": 13.13,
+      "lambda_mem_min": 10.14,
+      "lambda_mem_max": 15.58,
+      "RH_in_a": 0.5025,
+      "RH_out_a": 0.9956999999999999,
+      "RH_in_c": 0.5173,
+      "RH_out_c": 0.9804,
+      "y_H2_out": 0.9014,
+      "y_O2_out": 0.1417,
+      "m_H2_out_kg_s": 4.97e-06,
+      "m_O2_out_kg_s": 6.25e-05,
+      "j_continuation_A_m2": 8404.0,
+      "review_role": "provisional",
+      "j_from_current_A_m2": 8418.61130994989,
+      "stoich_a_M2p016": 2.6724780471049643,
+      "stoich_a_project_M2": 2.693857871481804,
+      "stoich_c_M32": 3.563397388470343
+    },
+    {
+      "source_column": "G",
+      "source_status": "保存场，续算中",
+      "area_m2": 0.034925000000000005,
+      "voltage_V": 0.8,
+      "T_in_a_K": 353.15,
+      "T_in_c_K": 353.15,
+      "m_in_a_kg_s": 1.5784e-05,
+      "m_in_c_kg_s": 0.00039701199999999997,
+      "y_H2_in": 0.9064,
+      "y_O2_in": 0.1903,
+      "m_H2_in_kg_s": 8.208999999999999e-06,
+      "m_O2_in_kg_s": 8.687e-05,
+      "y_water_in": 0.0936,
+      "y_N2_in": 0.7161,
+      "T_cool_in_K": 338.15,
+      "m_cool_per_side_kg_s": 0.008551,
+      "P_gas_out_abs_Pa": 253313.0,
+      "P_cool_out_abs_Pa": 150000.0,
+      "iterations_at_voltage": 2100.0,
+      "current_A": 174.49,
+      "j_saved_A_m2": 4996.276506800286,
+      "power_density_W_m2": 3997.021205440229,
+      "P_in_a_abs_Pa": 254706.0,
+      "P_in_c_abs_Pa": 262172.0,
+      "dp_a_Pa": 1394.0,
+      "dp_c_Pa": 8859.0,
+      "P_cool_in_abs_Pa": 156806.0,
+      "dp_cool_per_side_Pa": 6806.0,
+      "T_out_a_K": 338.21999999999997,
+      "T_out_c_K": 340.22999999999996,
+      "T_cool_out_a_K": 340.89,
+      "T_cool_out_c_K": 340.90999999999997,
+      "T_mem_mean_K": 340.2,
+      "T_mem_min_K": 338.40999999999997,
+      "T_mem_max_K": 343.0,
+      "lambda_mem_mean": 11.15,
+      "lambda_mem_min": 9.21,
+      "lambda_mem_max": 12.24,
+      "RH_in_a": 0.5027,
+      "RH_out_a": 0.9937,
+      "RH_in_c": 0.5175,
+      "RH_out_c": 0.995,
+      "y_H2_out": 0.8986,
+      "y_O2_out": 0.1618,
+      "m_H2_out_kg_s": 6.2300000000000005e-06,
+      "m_O2_out_kg_s": 7.242e-05,
+      "j_continuation_A_m2": 4968.6,
+      "review_role": "provisional",
+      "j_from_current_A_m2": 4996.134574087329,
+      "stoich_a_M2p016": 4.503192133702799,
+      "stoich_a_project_M2": 4.539217670772422,
+      "stoich_c_M32": 6.004413434340364
+    },
+    {
+      "source_column": "H",
+      "source_status": "保存场，续算中",
+      "area_m2": 0.034925000000000005,
+      "voltage_V": 0.85,
+      "T_in_a_K": 353.15,
+      "T_in_c_K": 353.15,
+      "m_in_a_kg_s": 1.5784e-05,
+      "m_in_c_kg_s": 0.00039701199999999997,
+      "y_H2_in": 0.9064,
+      "y_O2_in": 0.1903,
+      "m_H2_in_kg_s": 8.208999999999999e-06,
+      "m_O2_in_kg_s": 8.687e-05,
+      "y_water_in": 0.0936,
+      "y_N2_in": 0.7161,
+      "T_cool_in_K": 338.15,
+      "m_cool_per_side_kg_s": 0.008551,
+      "P_gas_out_abs_Pa": 253313.0,
+      "P_cool_out_abs_Pa": 150000.0,
+      "iterations_at_voltage": 1700.0,
+      "current_A": 70.37,
+      "j_saved_A_m2": 2015.0058668575518,
+      "power_density_W_m2": 1712.754986828919,
+      "P_in_a_abs_Pa": 254818.0,
+      "P_in_c_abs_Pa": 262283.0,
+      "dp_a_Pa": 1506.0,
+      "dp_c_Pa": 8970.0,
+      "P_cool_in_abs_Pa": 156806.0,
+      "dp_cool_per_side_Pa": 6806.0,
+      "T_out_a_K": 338.21999999999997,
+      "T_out_c_K": 339.69,
+      "T_cool_out_a_K": 340.79999999999995,
+      "T_cool_out_c_K": 340.76,
+      "T_mem_mean_K": 339.76,
+      "T_mem_min_K": 338.24,
+      "T_mem_max_K": 342.57,
+      "lambda_mem_mean": 9.6,
+      "lambda_mem_min": 7.23,
+      "lambda_mem_max": 10.33,
+      "RH_in_a": 0.503,
+      "RH_out_a": 0.9922,
+      "RH_in_c": 0.5177,
+      "RH_out_c": 0.9767,
+      "y_H2_out": 0.8989,
+      "y_O2_out": 0.17809999999999998,
+      "m_H2_out_kg_s": 7.3899999999999995e-06,
+      "m_O2_out_kg_s": 8.104e-05,
+      "j_continuation_A_m2": 2001.6000000000001,
+      "review_role": "provisional",
+      "j_from_current_A_m2": 2014.889047959914,
+      "stoich_a_M2p016": 11.166150282930248,
+      "stoich_a_project_M2": 11.255479485193689,
+      "stoich_c_M32": 14.888590310616031
+    },
+    {
+      "source_column": "I",
+      "source_status": "保存场，续算中",
+      "area_m2": 0.034925000000000005,
+      "voltage_V": 0.9,
+      "T_in_a_K": 353.15,
+      "T_in_c_K": 353.15,
+      "m_in_a_kg_s": 1.5784e-05,
+      "m_in_c_kg_s": 0.00039701199999999997,
+      "y_H2_in": 0.9064,
+      "y_O2_in": 0.1903,
+      "m_H2_in_kg_s": 8.208999999999999e-06,
+      "m_O2_in_kg_s": 8.687e-05,
+      "y_water_in": 0.0936,
+      "y_N2_in": 0.7161,
+      "T_cool_in_K": 338.15,
+      "m_cool_per_side_kg_s": 0.008551,
+      "P_gas_out_abs_Pa": 253313.0,
+      "P_cool_out_abs_Pa": 150000.0,
+      "iterations_at_voltage": 2100.0,
+      "current_A": 18.44,
+      "j_saved_A_m2": 527.9729620615606,
+      "power_density_W_m2": 475.1756658554045,
+      "P_in_a_abs_Pa": 254886.0,
+      "P_in_c_abs_Pa": 262302.0,
+      "dp_a_Pa": 1574.0,
+      "dp_c_Pa": 8989.0,
+      "P_cool_in_abs_Pa": 156806.0,
+      "dp_cool_per_side_Pa": 6806.0,
+      "T_out_a_K": 338.15999999999997,
+      "T_out_c_K": 338.53999999999996,
+      "T_cool_out_a_K": 338.37,
+      "T_cool_out_c_K": 338.34999999999997,
+      "T_mem_mean_K": 338.34,
+      "T_mem_min_K": 338.16999999999996,
+      "T_mem_max_K": 339.37,
+      "lambda_mem_mean": 8.89,
+      "lambda_mem_min": 8.32,
+      "lambda_mem_max": 9.1,
+      "RH_in_a": 0.5031,
+      "RH_out_a": 0.9691,
+      "RH_in_c": 0.5177,
+      "RH_out_c": 0.9465,
+      "y_H2_out": 0.9017000000000001,
+      "y_O2_out": 0.1873,
+      "m_H2_out_kg_s": 8.17e-06,
+      "m_O2_out_kg_s": 8.536e-05,
+      "j_continuation_A_m2": 527.0,
+      "review_role": "provisional",
+      "j_from_current_A_m2": 527.9885468861846,
+      "stoich_a_M2p016": 42.611821876887284,
+      "stoich_a_project_M2": 42.95271645190238,
+      "stoich_c_M32": 56.8172505508704
+    }
+  ]
+}

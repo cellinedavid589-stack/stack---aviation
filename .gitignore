@@ -1,0 +1,78 @@
+# Simulation outputs and run-specific source snapshots (keep original local data).
+/*_results/
+/*_runs/
+/output/
+/tmp/
+/thermal_interface_comparison/
+/thermal_reference_stage3/results/
+/thermal_reduction_stage4/results/
+/server_timing/results/
+/openloop/package_smoke/
+**/source_used/
+
+# Generated distribution bundles and packaging scratch work.
+/deliverables/
+/packaging/work_*/
+*.zip
+*.zip.sha256
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# MATLAB outputs: explicitly retain the four small, known runtime inputs.
+*.mat
+!/compressorData.mat
+!/compressorModelData.mat
+!/compressorModelData_portable.mat
+!/server_timing/fixtures/ccl_forcing_short.mat
+*.fig
+*.asv
+*.m~
+*.mexw64
+*.mexa64
+*.mexmaci64
+slprj/
+codegen/
+
+# Logs, temporary files and local execution state.
+*.log
+*.out
+*.err
+*.tmp
+*.temp
+*.lock
+STOP_REQUESTED
+matlab_crash_dump.*
+java.log.*
+/calibration/hzx_early_probe_tail.txt
+/calibration/water_audit_insertion.txt
+/calibration/water_balance_insertion.txt
+
+# Original paper library stays local; model notes, diagrams and calibration
+# inputs remain tracked. Add deliberately selected references separately.
+/ref pdf/
+
+# Python, operating-system and editor caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.swp
+*.swo
+/.vscode/
+/.idea/
+/.codex/
+/.gemini/
+
+# Local credentials/configuration; documentation and example env files stay.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
